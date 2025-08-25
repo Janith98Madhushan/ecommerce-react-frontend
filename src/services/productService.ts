@@ -2,7 +2,8 @@ import axios from "axios";
 import type { Product, ProductFormData } from "../types/product";
 
 const API_URL = "/api/products";
-axios.defaults.baseURL = "http://localhost:9000";
+// axios.defaults.baseURL = "http://localhost:9000";
+axios.defaults.baseURL = "http://192.168.68.128:8080";
 
 export const getProducts = async (): Promise<Product[]> => {
   const response = await axios.get<Product[]>(API_URL);
